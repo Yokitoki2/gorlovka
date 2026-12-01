@@ -8,9 +8,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Название сайта: все элементы с атрибутом data-site-name + заголовок вкладки
     document.querySelectorAll("[data-site-name]").forEach(el => { el.textContent = name; });
-    document.title = name + " — доставка еды";
+    document.title = name + " — контакты";
 
-    // Кнопки: id="0" — бот, id="1" — меню, id="2" — помощь
+    // Кнопки: id="0" — бот, id="1" — прайс-лист, id="2" — оператор
     if (links) {
         for (let i = 0; i < 3; i++) {
             const btn = document.getElementById(i.toString());
